@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نموذج الحجز</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      padding: 20px;
+      direction: rtl;
+    }
+
+    .form-container {
+      background-color: #fff;
+      padding: 25px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      margin-top: 20px;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="form-container">
+    <h2>نموذج حجز موعد</h2>
+
+    <form action="https://formsubmit.co/Omaroma742@gmail.com" method="POST">
+      <!-- استبدل الإيميل بإيميلك الحقيقي -->
+      
+      <label for="name">الاسم الكامل:</label>
+      <input type="text" name="الاسم" id="name" required>
+
+      <label for="phone">رقم الهاتف:</label>
+      <input type="tel" name="رقم الهاتف" id="phone" required>
+
+      <label for="date">تاريخ الحجز:</label>
+      <input type="date" name="تاريخ الحجز" id="date" required>
+
+      <label for="message">ملاحظات إضافية:</label>
+      <textarea name="ملاحظات" id="message" rows="4"></textarea>
+
+      <button type="submit">إرسال الطلب</button>
+    </form>
+  </div>
+
+</body>
+</html>
